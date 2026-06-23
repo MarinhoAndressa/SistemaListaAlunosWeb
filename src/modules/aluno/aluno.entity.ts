@@ -23,8 +23,15 @@ export class Aluno extends BaseEntity {
     @Column({ type: 'text', nullable: true })
     descricao?: string;
 
-    @Column({ type: 'decimal', precision: 10, scale: 2 })
-    preco!: number;
+    // @Column({ type: 'decimal', precision: 10, scale: 2 })
+    // preco!: number;
+
+    // Adicionando Data Nascimento e CPF
+    @Column({ type: 'date' })
+    data_nascimento!: Date;
+
+    @Column({ type: 'varchar', length: 14 })
+    cpf_aluno!: string;
 
     @Column({ type: 'boolean', default: true })
     ativo!: boolean;

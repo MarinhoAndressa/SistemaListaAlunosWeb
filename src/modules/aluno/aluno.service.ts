@@ -29,7 +29,7 @@ export class AlunoService {
     async create(dados: CreateAlunoDto): Promise<Aluno> {
         const aluno = Aluno.create({ ...dados, turma: { id: dados.turma } as any});
 
-        return await aluno.save();
+        return await aluno.save();                                    
     }
 
     async update(id: number, dados: UpdateAlunoDto): Promise<Aluno | null> {

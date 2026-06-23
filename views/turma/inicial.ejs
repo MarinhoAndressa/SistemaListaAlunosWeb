@@ -4,7 +4,7 @@
             <h4>
                 <%= titulo %>
             </h4>
-            <p class="mb-0">&raquo; Consulte todos os turmas</p>
+            <p class="mb-0">&raquo; Consulte todas as turmas</p>
         </div>
     </div>
     <div class="col-sm-6 p-md-0 justify-content-sm-end mt-2 mt-sm-0 d-flex">
@@ -34,7 +34,7 @@
                     </form>
                 </div>
 
-                <a href="/turmas/criar" class="btn btn-primary mb-2">Adicionar Novo Fornecedor</a>
+                <a href="/turmas/criar" class="btn btn-primary mb-2">Adicionar Nova Turma</a>
             </div>
             <div class="card-body">
                 <div class="table-responsive">
@@ -67,16 +67,20 @@
                                     </td>
                                     <td><%= dateFormat(turmas[index].criadoEm) %></td>
                                     <td>
-                                        <a href="/turmas/<%= turmas[index].id %>/editar" class="text-warning mr-1">
+                                        <a href="/turmas/<%= turmas[index].id %>/editar" class="text-warning mr-2">
                                             <i class="fa fa-pencil fa-lg"></i>
                                         </a>
                                         <a href="/turmas/<%= turmas[index].id %>/excluir" class="text-danger">
                                             <i class="fa fa-trash fa-lg"></i>
                                         </a>
                                         
-                                        <a href="#" class="text-secondary remover" data-name="<%= turmas[index].nome %>" data-id="<%= turmas[index].id %>">
+                                        <!-- <a href="#" 
+                                           class="text-danger remover" 
+                                           data-name="<%= turmas[index].nome %>" 
+                                           data-id="<%= turmas[index].id %>">
                                             <i class="fa fa-trash fa-lg"></i>
-                                        </a>
+                                        </a> -->
+
                                     </td>
                                 </tr>
                             <% } %>

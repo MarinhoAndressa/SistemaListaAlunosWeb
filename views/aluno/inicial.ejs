@@ -43,8 +43,8 @@
                             <tr>
                                 <th>#</th>
                                 <th>Nome</th>
-                                <th>Preço</th>
-                                <th>Fornecedor</th>
+                                <th>CPF</th>
+                                <th>Data de Nascimento</th>
                                 <th>Ativo</th>
                                 <th>Criado em</th>
                                 <th>Ações</th>
@@ -56,8 +56,8 @@
                                 <tr>
                                     <td><%= index + 1 %></td>
                                     <td><%= alunos[index].nome %></td>
-                                    <td><%= moneyFormat(alunos[index].preco) %></td>
-                                    <td><%= alunos[index]?.fornecedor?.nome ? alunos[index]?.fornecedor?.nome : '-' %></td>
+                                    <td><%= alunos[index].cpf_aluno %></td>
+                                    <td><%= alunos[index].data_nascimento %></td>
                                     <td>
                                         <% if (alunos[index].ativo) { %>
 
@@ -78,9 +78,9 @@
                                             <i class="fa fa-trash fa-lg"></i>
                                         </a>
                                         
-                                        <a href="#" class="text-secondary remover" data-name="<%= alunos[index].nome %>" data-id="<%= alunos[index].id %>">
+                                        <!-- <a href="#" class="text-secondary remover" data-name="<%= alunos[index].nome %>" data-id="<%= alunos[index].id %>">
                                             <i class="fa fa-trash fa-lg"></i>
-                                        </a>
+                                        </a> -->
                                     </td>
                                 </tr>
                             <% } %>
